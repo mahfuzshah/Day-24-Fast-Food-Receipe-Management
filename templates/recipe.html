@@ -1,0 +1,29 @@
+{% extends 'master/base.html' %}
+
+{% block body %}
+
+<form action="" method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    <h2>Add Recipe</h2>
+  
+    <!-- Recipe Name Input -->
+    <label for="name">Recipe Name</label>
+    <input type="text" id="name" name="name" placeholder="Recipe Name..">
+
+    <!-- Description Textarea -->
+    <label for="description">Description</label>
+    <textarea id="description" name="description" placeholder="Recipe Description.." style="height:150px"></textarea>
+
+    <!-- Category Input -->
+    <label for="category">Category Name</label>
+    <input type="text" id="category" name="category" placeholder="Recipe Category..">
+
+    <!-- Image Upload -->
+    <label for="image">Upload Image</label>
+    <input type="file" name="image" id="image">
+  
+    <!-- Submit Button -->
+    <input type="submit" value="Submit">
+</form>
+
+{% endblock body %}
